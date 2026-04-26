@@ -1,0 +1,19 @@
+User dan Passwor yang digunakan untuk mengakses aplikasi ini adalah :
+
+1. user : admin (administrator) - pass : 123
+
+2. user : user1 (staf gudang logistik) - pass : 123
+
+3. user : user2, user3 (staf lainnya (sdm, marketing, operasional)) - pass : 123
+
+4. user : leader (pimpinan) — pass : 123
+
+
+database persediaannya yg inventory.sql , jadi sebelum memilih import, buat dulu database persediaan, kemudian lakukan import
+
+45XP-A7C4-7D9S-68DZ-HBJB
+ZDUL-HXC2-KS6G-AN55-HTXN
+NJ9R-6ZVY-A96L-Q82W-WK72
+XX6E-EMEQ-UH6T-KCUK-EBPN
+Z4DV-2QS2-HRAB-BZZA-5ZH7
+AKYY-LGY2-FUPK-FBFB-BV4C 
